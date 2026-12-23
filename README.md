@@ -4,7 +4,7 @@
 
 ### AI Engineer · Computer Vision & 3D Perception
 
-<a href="https://kacperpawlowski.tech">
+<a href="https://kacperpawlowski.no">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF4F1A&center=true&vCenter=true&width=640&lines=Detection+%C2%B7+Segmentation+%C2%B7+Depth;LiDAR+SLAM+%C2%B7+Visual+odometry+%C2%B7+Sensor+fusion;From+raw+sensor+data+to+deployed+models" alt="Detection, segmentation, depth, LiDAR SLAM, from raw sensor data to deployed models" />
 </a>
 
@@ -21,7 +21,7 @@ student at NTNU in Trondheim (Computer Science with AI, and Industrial Mathemati
   "focus": ["computer vision", "3D perception", "edge AI"],
   "now": "AI engineer @ Lighthouse Consulting",
   "education": "MSc @ NTNU, AI & Industrial Mathematics",
-  "website": "kacperpawlowski.tech"
+  "website": "kacperpawlowski.no"
 }
 ```
 
@@ -93,7 +93,7 @@ reimplements a published method, its README compares my results with the paper's
 | ------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
 | **[age-estimation](https://github.com/kapi0okapi/age-estimation)** | Estimates a person's age from a face photo with a ConvNeXt network, after aligning the face with MediaPipe, and reports the error separately for age groups, genders and ethnicities. Off by **4.25** years on average. | <img src="assets/age-estimation.gif" width="300" alt="Face landmarks, alignment and the predicted age next to the actual age"> |
 
-More on **[kacperpawlowski.tech](https://kacperpawlowski.tech)**: project write-ups, technical articles
+More on **[kacperpawlowski.no](https://kacperpawlowski.no)**: project write-ups, technical articles
 (English, Norwegian, Polish) and a lab where four of these models run in your browser.
 
 ---
@@ -225,10 +225,10 @@ The AI and computer vision stack first, then everything else I build with.
 ## 📫 Let's connect
 
 <div align="center">
-  <a href="https://kacperpawlowski.tech">
+  <a href="https://kacperpawlowski.no">
     <img src="https://img.shields.io/badge/Website-FF4F1A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
   </a>
-  <a href="mailto:contact@kacperpawlowski.tech">
+  <a href="mailto:contact@kacperpawlowski.no">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/kacper-pawlowski-914ab8297/">
